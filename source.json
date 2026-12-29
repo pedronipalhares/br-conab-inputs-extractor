@@ -1,0 +1,23 @@
+{
+  "name": "Brazil · Conab inputs",
+  "hosts": [
+    "barramento.conab.gov.br",
+    "sistemas.conab.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_conab_inputs",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_CONAB_INPUTS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
